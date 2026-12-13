@@ -1,18 +1,23 @@
 # Updated each week by the issue writer. Only real, sourced numbers.
+# Source: Redfin Folsom housing market page (three months ending Nov. 2026), checked Dec. 11, 2026.
 area: Folsom
-month: October 2026
-month_short: Oct.
-sources: [Redfin, Movoto]
-takeaway: Prices are slightly below last year and homes are taking longer to sell, so buyers have more room to negotiate than they did a year ago.
+month: November 2026
+month_short: Nov.
+sources: [Redfin]
+takeaway: Prices are about the same as a year ago, and homes are selling a few days faster, but fewer homes are changing hands. These Redfin figures cover the three months ending in November.
 items:
   - label: Median sale price
-    value: "$741,984"
-    change: "▼ 3.0%"
+    value: "$764,445"
+    change: "▲ 0.1%"
+    change_label: vs. last year
+    direction: up
+  - label: Homes sold
+    value: "186"
+    change: "▼ 7.7%"
     change_label: vs. last year
     direction: down
-  - label: Median list price
-    value: "$785,000"
-  - label: Homes for sale
-    value: "382"
   - label: Median days on market
-    value: "70"
+    value: "25"
+    change: "▼ 4 days"
+    change_label: vs. last year
+    direction: down
