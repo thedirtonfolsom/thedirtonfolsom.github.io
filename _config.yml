@@ -14,6 +14,8 @@ noindex: true
 
 permalink: /issues/:year/:month/:day/:title/
 timezone: America/Los_Angeles
+# Issues are dated their Thursday but may be approved and published a day early.
+future: true
 
 plugins:
   - jekyll-feed
